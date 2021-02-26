@@ -91,3 +91,4 @@ Normalize function by  mean/sqrt(variance)
 
 `waipy.wavelet_plot(var, time, data_norm, dtmin, result)`
 
+![Nino3 wavelet plot](https://github.com/mabelcalim/waipy/blob/master/examples/figs/NINO3%20Sea%20Surface%20Temperature%20(seasonal).png)
